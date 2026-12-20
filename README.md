@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi, I'm Rebeca Cuellar
 
-<!--
-**r-cuellar/r-cuellar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechatronics Engineering student with a focus on Cyber-physical Systems and Robotics.
+I am interested in the integration of mechanical design, electronics, and software to develop engineering systems.
 
-Here are some ideas to get you started:
+## Areas of Interest
+- Robotics and Autonomous Systems
+- Mechanical Design
+- Additive Manufacturing
+- Control Engineering
+- Computer Vision
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+| Area | Tools and Technologies |
+| --- | --- |
+| Mechanical Design | SOLIDWORKS, CATIA, Fusion360 |
+| Robotics | ROS1, ROS2, UniversalRobots, ABB, OMRON |
+| Programming | Python, MATLAB, MicroPython |
+| Electronics | Arduino, STM32, ESP32, KiCAD |
+| Control | System modeling, PID controllers, State estimation |
+| Computer Vision | OpenCV, COGNEX In-Sight |
+
+## Featrured Projects
+Engineering projects and technical documentation.
